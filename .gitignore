@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+config.json
+cerebro_log.txt
+sinais/*.json
+sinais/*.tmp
+sinais/.ultimo
